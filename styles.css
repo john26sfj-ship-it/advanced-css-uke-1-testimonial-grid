@@ -1,11 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(260, 100%, 95%);
+  max-width: 1680px;
+  max-height: 1050px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: hsl(214, 17%, 92%);
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+h2 {
+  font-size: 13px;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+h3 {
+  font-size: 16px;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+p {
+  font-size: 13px;
+}
+
 .outer-grid {
+  max-width: 1300px;
   display: grid;
-  grid-template-columns: 300px 300px 300px 300px;
-  grid-template-rows: auto auto;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+  height: 600px;
 }
 
 .eachTestimonial {
+  border: none;
+  border-radius: 8px;
+  background-color: lightgray;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2% 8%;
+  gap: 10px;
+}
+
+.picNameTitle {
   display: flex;
   justify-content: flex-start;
-  align-items: center;
+  gap: 20px;
+}
+
+.pic {
+  border: 2px solid hsl(214, 17%, 92%);
+  border-radius: 50%;
+}
+
+.nameTitle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.daniel {
+  background-color: hsl(263, 55%, 52%);
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+}
+
+.jonathan {
+  background-color: hsl(217, 19%, 35%);
+  grid-column: 3 /4;
+  grid-row: 1 / 2;
+}
+
+.jeanette {
+  color: hsl(0, 0%, 7%);
+  background-color: hsl(214, 17%, 92%);
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+}
+.patrick {
+  background-color: hsl(0, 0%, 7%);
+  grid-column: 2 / 4;
+  grid-row: 2 /3;
+}
+
+.kira {
+  color: hsl(0, 0%, 7%);
+  background-color: hsl(214, 17%, 92%);
+  grid-column: 4 / 5;
+  grid-row: 1 / 3;
 }
